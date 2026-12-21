@@ -3,8 +3,13 @@
 建议导入名为 `config_defaults`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-apply_defaults(input, options) -> Result
-defaults_diagnostic(error) -> Diagnostic
+has(rows, key) -> bool
+get(rows, key) -> const u8[:]
+get_or(rows, key, fallback) -> const u8[:]
+is_default(rows, key) -> bool
+count_defaults(rows) -> i64
+apply_defaults(rows, defaults, err, added) -> i64
+defaults_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |
